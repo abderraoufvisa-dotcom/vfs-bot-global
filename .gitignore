@@ -10,7 +10,9 @@ sessions/
 
 # Logs
 *.log
-logs/
+/logs/
+backend/logs/
+frontend/logs/
 
 # OS
 .DS_Store
